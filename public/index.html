@@ -1,1 +1,39 @@
-
+<!doctype html>
+<html lang="ar-SD" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jabana (جبنة)</title>
+<link rel="icon" href="/icons/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1><img src="/icons/favicon.svg" alt="" width="32" height="32"> <span data-i="app"></span></h1>
+  <select id="lang" aria-label="Language / اللغة"><option value="ar-SD">سوداني</option><option value="ar">العربية</option><option value="en">English</option></select>
+</header>
+<p id="status" role="status" aria-live="polite"></p>
+<main id="lobby">
+  <form id="create">
+    <label><span data-i="you"></span><input id="user" maxlength="24" required autocomplete="off"></label>
+    <label><span data-i="room"></span><input id="name" maxlength="40" required></label>
+    <label><span data-i="about"></span><input id="description" maxlength="160"></label>
+    <button data-i="create"></button>
+  </form>
+  <label><span data-i="search"></span><input id="search" type="search"></label>
+  <ul id="rooms"></ul>
+</main>
+<main id="call" hidden>
+  <h2 id="title"></h2>
+  <ul id="members"></ul>
+  <ol id="log" aria-live="polite"></ol>
+  <form id="chat"><input id="text" maxlength="500" required data-label="message"><button data-i="send"></button></form>
+  <nav>
+    <button id="mic" type="button" aria-pressed="false"><span aria-hidden="true">🎙️</span> <span data-i="mic"></span></button>
+    <button id="leave" type="button" class="danger"><span aria-hidden="true">🚪</span> <span data-i="leave"></span></button>
+  </nav>
+</main>
+<div id="audio"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
